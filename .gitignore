@@ -1,0 +1,23 @@
+# Build output
+Release/
+build/
+dist/
+bin/
+obj/
+*.exe
+*.pdb
+
+# Visual Studio / Rider
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Logs (should never be produced, but ignore just in case)
+logs/
+*.log
